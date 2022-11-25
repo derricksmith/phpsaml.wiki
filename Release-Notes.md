@@ -1,7 +1,7 @@
 # Version 1.3.0 - Unreleased
-* Upgraded PHP-SAML library to 4.0
-* Added front/inventory.php to URL exclusions
-* JIT Rules improvements
+* Upgraded PHP-SAML library to 4.0 - Finished
+* Added front/inventory.php to URL exclusions - Finished
+* JIT Rules improvements - Unfinished
 
 # Version 1.2.1 - Current Release
 * Fix installation process - add default value for JIT
