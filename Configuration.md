@@ -1,4 +1,4 @@
-#### Main Configuration
+# Main Configuration
 
 Enter settings on the Plugin Page
 ![GLPI Settings Page](https://derrick-smith.com/wp-content/uploads/2020/10/Settings.png)
