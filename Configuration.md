@@ -1,16 +1,18 @@
 # Main Configuration
 
 Enter settings on the Plugin Page
-![GLPI Settings Page](https://derrick-smith.com/wp-content/uploads/2020/10/Settings.png)
 
 * Plugin Enforced = Force SSO login or allow visitors to login using internal GLPI authentication (useful for testing).
-* Strict = PHPSAML setting rejects unsigned or unencrypted messages and follows SAML standard strictly, read more ![here](https://github.com/onelogin/php-saml)
+* Strict = PHPSAML setting rejects unsigned or unencrypted messages and follows SAML standard strictly
+> If 'strict' is True, then the PHP Toolkit will reject unsigned or unencrypted messages if it expects them to be signed or encrypted. Also it will reject the messages if the SAML standard is not strictly followed: Destination, NameId, Conditions ... are validated too. Read More ![here](https://github.com/onelogin/php-saml)
 * Debug = Logs to the GLPI PHP log
 * JIT = Just in Time Provisioning adds the authenticated user to GLPI if it does not already exist
 
 * SP Certificate = Your webserver certificate
 * SP Certificate Key = Your webserver certificate key
 * NameID = NameID required by your IdP
+
+![GLPI Settings Page](https://derrick-smith.com/wp-content/uploads/2020/10/Settings.png)
 
 ## Name ID requirement
 You can change the NameID that is sent from PHPSAML to the IdP or leave as unspecified.  Unspecified will work in most cases but some IdPs expect a specific NameID format.  Sending an incorrect NameID claim will result in a SAML Response error.
