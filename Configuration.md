@@ -2,11 +2,15 @@
 
 Enter settings on the Plugin Page
 
-* Plugin Enforced = Force SSO login or allow visitors to login using internal GLPI authentication (useful for testing).
-* Strict = PHPSAML setting rejects unsigned or unencrypted messages and follows SAML standard strictly
+## Plugin Enforced
+Force SSO login or allow visitors to login using internal GLPI authentication (useful for testing).
+## Strict
+PHPSAML setting rejects unsigned or unencrypted messages and follows SAML standard strictly
 > If 'strict' is True, then the PHP Toolkit will reject unsigned or unencrypted messages if it expects them to be signed or encrypted. Also it will reject the messages if the SAML standard is not strictly followed: Destination, NameId, Conditions ... are validated too. [Read More](https://github.com/onelogin/php-saml)
-* Debug = Logs to the GLPI PHP log
-* JIT = Just in Time Provisioning adds the authenticated user to GLPI if it does not already exist
+## Debug
+Logs to the GLPI PHP log
+## Just In Time (JIT) Provisioning
+Just in Time Provisioning adds the authenticated user to GLPI if it does not already exist
 
 * SP Certificate = Your webserver certificate
 * SP Certificate Key = Your webserver certificate key
