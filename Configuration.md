@@ -12,9 +12,6 @@ Enter settings on the Plugin Page
 * SP Certificate Key = Your webserver certificate key
 * NameID = NameID required by your IdP
 
-## Where to find IdP settings required for GLPI?
-![Azure AD Configuration](https://derrick-smith.com/wp-content/uploads/2020/10/Azure-Configuration.png)
-
 ## Name ID requirement
 You can change the NameID that is sent from PHPSAML to the IdP or leave as unspecified.  Unspecified will work in most cases but some IdPs expect a specific NameID format.  Sending an incorrect NameID claim will result in a SAML Response error.
 
@@ -30,3 +27,6 @@ You can change the NameID that is sent from PHPSAML to the IdP or leave as unspe
 
 For Azure AD, the following NameID configuration is correct.  You could also use user.mail as the Source Attribute.
 ![Azure AD NameID](https://derrick-smith.com/wp-content/uploads/2021/03/PHPSAML-nameid.png)
+
+## Where to find IdP settings required for GLPI?
+![Azure AD Configuration](https://derrick-smith.com/wp-content/uploads/2020/10/Azure-Configuration.png)
