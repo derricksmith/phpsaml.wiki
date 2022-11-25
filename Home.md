@@ -1,4 +1,8 @@
-### Why SAML?
+# About
+
+This is a GLPI plugin that facilitates single sign on authentication with an identity provider using the SAML 2.0 protocol.  This tool leverages the Onelogin PHP library.  Tested with ADFS 2.0+ and Google IDP
+
+# Why SAML?
 
 SAML is an XML-based standard for web browser single sign-on and is defined by the OASIS Security Services Technical Committee. The standard has been around since 2002, but lately it is becoming popular due its advantages:
 
