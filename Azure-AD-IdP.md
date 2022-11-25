@@ -5,6 +5,7 @@
 > * Entity ID = {Your GLPI web server base URL}
 > * Reply URL (Assertion Consumer Service URL) = {Your GLPI web server base URL}/plugins/phpsaml/front/acs.php
 
+## NameID
 For Azure AD, the following NameID configuration is correct.  You could also use user.mail as the Source Attribute.
 ![Azure AD NameID](https://derrick-smith.com/wp-content/uploads/2021/03/PHPSAML-nameid.png)
 
