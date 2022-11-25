@@ -52,4 +52,6 @@ NameID format required by your IdP.  You can change the NameID that is sent from
 
 ### Sign Logout Response
 
+<!--
 ![GLPI Settings Page](https://derrick-smith.com/wp-content/uploads/2020/10/Settings.png)
+-->
